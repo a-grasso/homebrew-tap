@@ -5,8 +5,8 @@ class Reflock < Formula
 
   desc "Lockfile for cross-references in a mixed docs and code tree"
   homepage "https://github.com/a-grasso/reflock"
-  url "https://github.com/a-grasso/reflock/archive/refs/tags/v0.4.2.tar.gz"
-  sha256 "abe654c725eb760575bad1d673f525c7b2fa356ad3d83bc94ad175732b688765"
+  url "https://github.com/a-grasso/reflock/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "db9619c37858c7ba4d74d0886b3a3253cf1d34eaf5be2b3d26165c0e21d6f868"
   license "MIT"
 
   depends_on "python@3.13"
