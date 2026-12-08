@@ -1,8 +1,8 @@
 class Cursorwrap < Formula
   desc "Wrap the mouse pointer around the outer edges of a multi-display macOS desktop"
   homepage "https://github.com/a-grasso/cursorwrap"
-  url "https://github.com/a-grasso/cursorwrap/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "a707d98ad2219325428da9a925d66370d5c9b606800b4d86e87b4d51d2e62a1c"
+  url "https://github.com/a-grasso/cursorwrap/archive/refs/tags/v0.2.3.tar.gz"
+  sha256 "17c0d1980118f2d6ae72c7d7236bc1f67b73981ff6f46f2d58be5bd36ef7cb6a"
   license "MIT"
 
   # Built from source rather than shipped as a cask: the app is signed ad-hoc,
